@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AssetHub - Roblox Marketplace</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #111;
+    color: white;
+}
+
+header {
+    background: #1f1f1f;
+    padding: 15px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background: #222;
+}
+
+nav button {
+    padding: 12px 20px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+nav button:hover {
+    background: #333;
+}
+
+.container {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1c1c1c;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.price {
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+.buy-btn {
+    padding: 8px 15px;
+    background: #00c853;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+}
+
+.buy-btn:hover {
+    background: #00e676;
+}
+
+.hidden {
+    display: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>🎮 AssetHub - Roblox Marketplace</header>
+
+<nav>
+    <button onclick="showPage('shop')">Shop</button>
+    <button onclick="showPage('free')">Free Items</button>
+</nav>
+
+<!-- SHOP PAGE -->
+<div id="shop" class="container">
+    <div class="card">
+        <img src="https://via.placeholder.com/200" alt="Asset">
+        <h3>Pro Sword</h3>
+        <div class="price">50 Robux</div>
+        <button class="buy-btn">Buy</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/200" alt="Asset">
+        <h3>VIP Gamepass</h3>
+        <div class="price">100 Robux</div>
+        <button class="buy-btn">Buy</button>
+    </div>
+</div>
+
+<!-- FREE ITEMS PAGE -->
+<div id="free" class="container hidden">
+    <div class="card">
+        <img src="https://via.placeholder.com/200" alt="Free Asset">
+        <h3>Starter Hat</h3>
+        <div class="price">FREE</div>
+        <button class="buy-btn">Download</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/200" alt="Free Asset">
+        <h3>Basic Trail</h3>
+        <div class="price">FREE</div>
+        <button class="buy-btn">Download</button>
+    </div>
+</div>
+
+<script>
+function showPage(page) {
+    document.getElementById("shop").classList.add("hidden");
+    document.getElementById("free").classList.add("hidden");
+
+    document.getElementById(page).classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
